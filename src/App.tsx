@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import './App.css'
 import { DynamicForm } from './DynamicForm'
 import type { FormSchema } from './types';
 
@@ -46,7 +45,6 @@ function App() {
   const [formKey, setFormKey] = useState(0);
 
   const handleFormSubmit = (data: Record<string, any>) => {
-    console.log("Form Submitted:", data);
     setSubmittedData(data);
   };
 
